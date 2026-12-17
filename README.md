@@ -1,5 +1,9 @@
 # QuireOS
 
+> **The hosted services are down.** The store, site and example apps that ran at quireos.dev were taken off
+> Cloudflare on 17 December 2026. The code here still builds and runs: deploy `cloudflare/` to your own
+> account to host a store, as [the deployment notes](docs/deployment.md) describe.
+
 An open-source operating system for e-paper devices with an app store. Apps are hosted anywhere on
 the web and described as small JSON screens; the device renders them and handles taps locally.
 
